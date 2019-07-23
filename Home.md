@@ -9,7 +9,19 @@ I push this to github when I began working in AI.
 
 ## Outline
 
-  * Two camps
+  * Two camps (for now)
     + EU (Earth Union) , human with super tech
     + SS (Scarlet Scorpion) , infected with magic 
+  * Units
+    + Hero (Limited one per campaign) , more powerful , more skills 
+    + soldier and vehicle .
+    + Turret (Instead of instruction) 
+  * Commander skill (not hero's skill)
+    + Build and destroy (Turret)
+    + Coordinate (Troop)
+    + Special (Do damage or give supply)
+
+
+
+
 
