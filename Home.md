@@ -9,7 +9,7 @@ I push this to github when I began working in AI.
 
 <br>
 
-## Outline
+## Requirements
 
   * Two camps (for now)
     + EU (Earth Union) , human with super tech
@@ -29,7 +29,10 @@ I push this to github when I began working in AI.
   * Combined AI (ToDo)
     + Try to use tensorflow-lite to build small ai for mobile
 
-
-
+## Outline
+  * Chapter ONE <Block System>
+    + 1.0 Abstract
+    + 1.1 Requirement
+    + 1.2 Design
 
 
