@@ -30,7 +30,7 @@ I push this to github when I began working in AI.
     + Try to use tensorflow-lite to build small ai for mobile
 
 ## Outline
-  * Chapter ONE <Block System>
+  * Chapter ONE Block System
     + 1.0 Abstract
     + 1.1 Requirement
     + 1.2 Design
