@@ -8,7 +8,6 @@
   + Cubic ( length[x-aix] ; width[z-aix] ; height[y-aix] ; zero in deploy point )
   + Type ( basic for all ; turret or base that can not attach anything ; energy block)
   + Deploy (deploy point )
-  + Neibor (basic only ;octree for eight neibor [can be empty] ) 
   + Life (Health or not)
   + Cost (Money and energy)
 
